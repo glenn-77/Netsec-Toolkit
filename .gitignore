@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Environment variables & secrets (API keys, etc.)
+.env
+.env.*
+
+# Generated scan reports & outputs
+reports/
+*.json
+*.csv
+*.pcap
+*.log
+
+# Testing & linting caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDEs & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
